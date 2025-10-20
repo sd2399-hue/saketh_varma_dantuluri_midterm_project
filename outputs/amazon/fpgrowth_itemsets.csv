@@ -1,0 +1,16 @@
+support,itemsets
+0.65,frozenset({'Java For Dummies'})
+0.65,frozenset({'Android Programming: The Big Nerd Ranch'})
+0.55,frozenset({'A Beginner’s Guide'})
+0.5,frozenset({'Java: The Complete Reference'})
+0.4,frozenset({'Head First Java 2nd Edition'})
+0.3,frozenset({'Beginning Programming with Java'})
+0.45,"frozenset({'Java For Dummies', 'Android Programming: The Big Nerd Ranch'})"
+0.45,"frozenset({'A Beginner’s Guide', 'Java For Dummies'})"
+0.3,"frozenset({'A Beginner’s Guide', 'Android Programming: The Big Nerd Ranch'})"
+0.5,"frozenset({'Java: The Complete Reference', 'Java For Dummies'})"
+0.45,"frozenset({'Java: The Complete Reference', 'A Beginner’s Guide'})"
+0.3,"frozenset({'Java: The Complete Reference', 'Android Programming: The Big Nerd Ranch'})"
+0.45,"frozenset({'Java: The Complete Reference', 'Java For Dummies', 'A Beginner’s Guide'})"
+0.3,"frozenset({'Java: The Complete Reference', 'Java For Dummies', 'Android Programming: The Big Nerd Ranch'})"
+0.3,"frozenset({'Android Programming: The Big Nerd Ranch', 'Head First Java 2nd Edition'})"

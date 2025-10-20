@@ -1,0 +1,30 @@
+support,itemsets
+0.55,frozenset({'Bed Skirts'})
+0.35,frozenset({'Bedding Collections'})
+0.35,frozenset({'Bedspreads'})
+0.5,frozenset({'Decorative Pillows'})
+0.3,frozenset({'Embroidered Bedspread'})
+0.6,frozenset({'Kids Bedding'})
+0.4,frozenset({'Quilts'})
+0.55,frozenset({'Shams'})
+0.5,frozenset({'Sheets'})
+0.35,"frozenset({'Bedspreads', 'Bed Skirts'})"
+0.5,"frozenset({'Bed Skirts', 'Kids Bedding'})"
+0.45,"frozenset({'Shams', 'Bed Skirts'})"
+0.45,"frozenset({'Bed Skirts', 'Sheets'})"
+0.3,"frozenset({'Bedding Collections', 'Kids Bedding'})"
+0.35,"frozenset({'Bedspreads', 'Kids Bedding'})"
+0.35,"frozenset({'Bedspreads', 'Sheets'})"
+0.3,"frozenset({'Decorative Pillows', 'Quilts'})"
+0.45,"frozenset({'Shams', 'Kids Bedding'})"
+0.5,"frozenset({'Kids Bedding', 'Sheets'})"
+0.35,"frozenset({'Shams', 'Sheets'})"
+0.35,"frozenset({'Bedspreads', 'Bed Skirts', 'Kids Bedding'})"
+0.35,"frozenset({'Bedspreads', 'Bed Skirts', 'Sheets'})"
+0.4,"frozenset({'Shams', 'Bed Skirts', 'Kids Bedding'})"
+0.45,"frozenset({'Bed Skirts', 'Kids Bedding', 'Sheets'})"
+0.35,"frozenset({'Shams', 'Bed Skirts', 'Sheets'})"
+0.35,"frozenset({'Bedspreads', 'Kids Bedding', 'Sheets'})"
+0.35,"frozenset({'Shams', 'Kids Bedding', 'Sheets'})"
+0.35,"frozenset({'Bedspreads', 'Bed Skirts', 'Kids Bedding', 'Sheets'})"
+0.35,"frozenset({'Shams', 'Bed Skirts', 'Kids Bedding', 'Sheets'})"

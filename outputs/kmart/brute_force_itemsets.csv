@@ -1,0 +1,30 @@
+itemset,support
+"('Bed Skirts',)",0.55
+"('Bedding Collections',)",0.35
+"('Bedspreads',)",0.35
+"('Decorative Pillows',)",0.5
+"('Embroidered Bedspread',)",0.3
+"('Kids Bedding',)",0.6
+"('Quilts',)",0.4
+"('Shams',)",0.55
+"('Sheets',)",0.5
+"('Bed Skirts', 'Bedspreads')",0.35
+"('Bed Skirts', 'Kids Bedding')",0.5
+"('Bed Skirts', 'Shams')",0.45
+"('Bed Skirts', 'Sheets')",0.45
+"('Bedding Collections', 'Kids Bedding')",0.3
+"('Bedspreads', 'Kids Bedding')",0.35
+"('Bedspreads', 'Sheets')",0.35
+"('Decorative Pillows', 'Quilts')",0.3
+"('Kids Bedding', 'Shams')",0.45
+"('Kids Bedding', 'Sheets')",0.5
+"('Shams', 'Sheets')",0.35
+"('Bed Skirts', 'Bedspreads', 'Kids Bedding')",0.35
+"('Bed Skirts', 'Bedspreads', 'Sheets')",0.35
+"('Bed Skirts', 'Kids Bedding', 'Shams')",0.4
+"('Bed Skirts', 'Kids Bedding', 'Sheets')",0.45
+"('Bed Skirts', 'Shams', 'Sheets')",0.35
+"('Bedspreads', 'Kids Bedding', 'Sheets')",0.35
+"('Kids Bedding', 'Shams', 'Sheets')",0.35
+"('Bed Skirts', 'Bedspreads', 'Kids Bedding', 'Sheets')",0.35
+"('Bed Skirts', 'Kids Bedding', 'Shams', 'Sheets')",0.35

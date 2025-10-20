@@ -1,0 +1,92 @@
+antecedent,consequent,support,confidence
+"('Bed Skirts',)","('Bedspreads',)",0.35,0.6363636363636362
+"('Bedspreads',)","('Bed Skirts',)",0.35,1.0
+"('Bed Skirts',)","('Kids Bedding',)",0.5,0.9090909090909091
+"('Kids Bedding',)","('Bed Skirts',)",0.5,0.8333333333333334
+"('Bed Skirts',)","('Shams',)",0.45,0.8181818181818181
+"('Shams',)","('Bed Skirts',)",0.45,0.8181818181818181
+"('Bed Skirts',)","('Sheets',)",0.45,0.8181818181818181
+"('Sheets',)","('Bed Skirts',)",0.45,0.9
+"('Bedding Collections',)","('Kids Bedding',)",0.3,0.8571428571428572
+"('Bedspreads',)","('Kids Bedding',)",0.35,1.0
+"('Kids Bedding',)","('Bedspreads',)",0.35,0.5833333333333334
+"('Bedspreads',)","('Sheets',)",0.35,1.0
+"('Sheets',)","('Bedspreads',)",0.35,0.7
+"('Decorative Pillows',)","('Quilts',)",0.3,0.6
+"('Quilts',)","('Decorative Pillows',)",0.3,0.7499999999999999
+"('Kids Bedding',)","('Shams',)",0.45,0.75
+"('Shams',)","('Kids Bedding',)",0.45,0.8181818181818181
+"('Kids Bedding',)","('Sheets',)",0.5,0.8333333333333334
+"('Sheets',)","('Kids Bedding',)",0.5,1.0
+"('Shams',)","('Sheets',)",0.35,0.6363636363636362
+"('Sheets',)","('Shams',)",0.35,0.7
+"('Bed Skirts',)","('Bedspreads', 'Kids Bedding')",0.35,0.6363636363636362
+"('Bedspreads',)","('Bed Skirts', 'Kids Bedding')",0.35,1.0
+"('Kids Bedding',)","('Bed Skirts', 'Bedspreads')",0.35,0.5833333333333334
+"('Bed Skirts', 'Bedspreads')","('Kids Bedding',)",0.35,1.0
+"('Bed Skirts', 'Kids Bedding')","('Bedspreads',)",0.35,0.7
+"('Bedspreads', 'Kids Bedding')","('Bed Skirts',)",0.35,1.0
+"('Bed Skirts',)","('Bedspreads', 'Sheets')",0.35,0.6363636363636362
+"('Bedspreads',)","('Bed Skirts', 'Sheets')",0.35,1.0
+"('Sheets',)","('Bed Skirts', 'Bedspreads')",0.35,0.7
+"('Bed Skirts', 'Bedspreads')","('Sheets',)",0.35,1.0
+"('Bed Skirts', 'Sheets')","('Bedspreads',)",0.35,0.7777777777777777
+"('Bedspreads', 'Sheets')","('Bed Skirts',)",0.35,1.0
+"('Bed Skirts',)","('Kids Bedding', 'Shams')",0.4,0.7272727272727273
+"('Kids Bedding',)","('Bed Skirts', 'Shams')",0.4,0.6666666666666667
+"('Shams',)","('Bed Skirts', 'Kids Bedding')",0.4,0.7272727272727273
+"('Bed Skirts', 'Kids Bedding')","('Shams',)",0.4,0.8
+"('Bed Skirts', 'Shams')","('Kids Bedding',)",0.4,0.888888888888889
+"('Kids Bedding', 'Shams')","('Bed Skirts',)",0.4,0.888888888888889
+"('Bed Skirts',)","('Kids Bedding', 'Sheets')",0.45,0.8181818181818181
+"('Kids Bedding',)","('Bed Skirts', 'Sheets')",0.45,0.75
+"('Sheets',)","('Bed Skirts', 'Kids Bedding')",0.45,0.9
+"('Bed Skirts', 'Kids Bedding')","('Sheets',)",0.45,0.9
+"('Bed Skirts', 'Sheets')","('Kids Bedding',)",0.45,1.0
+"('Kids Bedding', 'Sheets')","('Bed Skirts',)",0.45,0.9
+"('Bed Skirts',)","('Shams', 'Sheets')",0.35,0.6363636363636362
+"('Shams',)","('Bed Skirts', 'Sheets')",0.35,0.6363636363636362
+"('Sheets',)","('Bed Skirts', 'Shams')",0.35,0.7
+"('Bed Skirts', 'Shams')","('Sheets',)",0.35,0.7777777777777777
+"('Bed Skirts', 'Sheets')","('Shams',)",0.35,0.7777777777777777
+"('Shams', 'Sheets')","('Bed Skirts',)",0.35,1.0
+"('Bedspreads',)","('Kids Bedding', 'Sheets')",0.35,1.0
+"('Kids Bedding',)","('Bedspreads', 'Sheets')",0.35,0.5833333333333334
+"('Sheets',)","('Bedspreads', 'Kids Bedding')",0.35,0.7
+"('Bedspreads', 'Kids Bedding')","('Sheets',)",0.35,1.0
+"('Bedspreads', 'Sheets')","('Kids Bedding',)",0.35,1.0
+"('Kids Bedding', 'Sheets')","('Bedspreads',)",0.35,0.7
+"('Kids Bedding',)","('Shams', 'Sheets')",0.35,0.5833333333333334
+"('Shams',)","('Kids Bedding', 'Sheets')",0.35,0.6363636363636362
+"('Sheets',)","('Kids Bedding', 'Shams')",0.35,0.7
+"('Kids Bedding', 'Shams')","('Sheets',)",0.35,0.7777777777777777
+"('Kids Bedding', 'Sheets')","('Shams',)",0.35,0.7
+"('Shams', 'Sheets')","('Kids Bedding',)",0.35,1.0
+"('Bed Skirts',)","('Bedspreads', 'Kids Bedding', 'Sheets')",0.35,0.6363636363636362
+"('Bedspreads',)","('Bed Skirts', 'Kids Bedding', 'Sheets')",0.35,1.0
+"('Kids Bedding',)","('Bed Skirts', 'Bedspreads', 'Sheets')",0.35,0.5833333333333334
+"('Sheets',)","('Bed Skirts', 'Bedspreads', 'Kids Bedding')",0.35,0.7
+"('Bed Skirts', 'Bedspreads')","('Kids Bedding', 'Sheets')",0.35,1.0
+"('Bed Skirts', 'Kids Bedding')","('Bedspreads', 'Sheets')",0.35,0.7
+"('Bed Skirts', 'Sheets')","('Bedspreads', 'Kids Bedding')",0.35,0.7777777777777777
+"('Bedspreads', 'Kids Bedding')","('Bed Skirts', 'Sheets')",0.35,1.0
+"('Bedspreads', 'Sheets')","('Bed Skirts', 'Kids Bedding')",0.35,1.0
+"('Kids Bedding', 'Sheets')","('Bed Skirts', 'Bedspreads')",0.35,0.7
+"('Bed Skirts', 'Bedspreads', 'Kids Bedding')","('Sheets',)",0.35,1.0
+"('Bed Skirts', 'Bedspreads', 'Sheets')","('Kids Bedding',)",0.35,1.0
+"('Bed Skirts', 'Kids Bedding', 'Sheets')","('Bedspreads',)",0.35,0.7777777777777777
+"('Bedspreads', 'Kids Bedding', 'Sheets')","('Bed Skirts',)",0.35,1.0
+"('Bed Skirts',)","('Kids Bedding', 'Shams', 'Sheets')",0.35,0.6363636363636362
+"('Kids Bedding',)","('Bed Skirts', 'Shams', 'Sheets')",0.35,0.5833333333333334
+"('Shams',)","('Bed Skirts', 'Kids Bedding', 'Sheets')",0.35,0.6363636363636362
+"('Sheets',)","('Bed Skirts', 'Kids Bedding', 'Shams')",0.35,0.7
+"('Bed Skirts', 'Kids Bedding')","('Shams', 'Sheets')",0.35,0.7
+"('Bed Skirts', 'Shams')","('Kids Bedding', 'Sheets')",0.35,0.7777777777777777
+"('Bed Skirts', 'Sheets')","('Kids Bedding', 'Shams')",0.35,0.7777777777777777
+"('Kids Bedding', 'Shams')","('Bed Skirts', 'Sheets')",0.35,0.7777777777777777
+"('Kids Bedding', 'Sheets')","('Bed Skirts', 'Shams')",0.35,0.7
+"('Shams', 'Sheets')","('Bed Skirts', 'Kids Bedding')",0.35,1.0
+"('Bed Skirts', 'Kids Bedding', 'Shams')","('Sheets',)",0.35,0.8749999999999999
+"('Bed Skirts', 'Kids Bedding', 'Sheets')","('Shams',)",0.35,0.7777777777777777
+"('Bed Skirts', 'Shams', 'Sheets')","('Kids Bedding',)",0.35,1.0
+"('Kids Bedding', 'Shams', 'Sheets')","('Bed Skirts',)",0.35,1.0
